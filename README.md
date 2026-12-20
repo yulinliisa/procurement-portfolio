@@ -1,4 +1,4 @@
-# Procurement Portfolio – Yelyzaveta Petrenko
+# Procurement Portfolio – Yelyzaveta(Lisa) Petrenko
 
 MSc student in Information and Service Management at Aalto University, focusing on procurement and supply chain management.
 
